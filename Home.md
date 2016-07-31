@@ -44,6 +44,36 @@ package test;
   } 
 
 
+    public class Header {
+      @NotNullValidation()
+      @ColorCell(blue = 100,green = 10,red = 250)
+      private String name;
+      @NotNullValidation()
+      @ColorCell(blue = 200,green = 150,red = 80)
+      private String family;
+
+      public Header() {
+     }
+
+      public String getName() {
+         return name;
+      }
+
+      public void setName(String name) {
+          this.name = name;
+      }
+
+      public String getFamily() {
+           return family;
+     }
+
+     public void setFamily(String family) {
+         this.family = family;
+      }
+  }
+
+
+
 after your entity ready you must write this code:
 
         ParserManager excelManager = ExcelManagerFactory.getExcelParserManager("d:\\Book1.xlsx",MessageExcel.class);
