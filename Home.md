@@ -3,22 +3,24 @@ Hi.
 Hello.
 This framework works with Excel file format Mtn.tnha second thing you do with Annvtatyvn a correct model and related marks and Framvvrk delivered to you.
 
+
+
 package test;
 
-import ir.bmi.api.excelParser.annotation.sheet.Sheet;
-import ir.bmi.api.excelParser.annotation.validation.NotNullValidation;
+    import ir.bmi.api.excelParser.annotation.sheet.Sheet;
+    import ir.bmi.api.excelParser.annotation.validation.NotNullValidation;
 
-import java.util.ArrayList;
-import java.util.List;
+    import java.util.ArrayList;
+    import java.util.List;
 
 /**
  * Created by alotfi on 5/24/2016.
  */
-public class MessageExcel {
-    @Sheet(name = "test")
-    private Header header;
-    @Sheet(name = "test1")
-    private List<Body> message;
+  public class MessageExcel {
+     @Sheet(name = "test")
+     private Header header;
+     @Sheet(name = "test1")
+     private List<Body> message;
 
     public MessageExcel() {
         this.header = new Header();
