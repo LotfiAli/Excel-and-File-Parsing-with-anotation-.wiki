@@ -13,19 +13,17 @@ package test;
     import java.util.ArrayList;
     import java.util.List;
 
-   /**
-    * Created by alotfi on 5/24/2016.
-   */
-     public class MessageExcel {
-       @Sheet(name = "test")
-       private Header header;
-       @Sheet(name = "test1")
-       private List<Body> message;
 
-      public MessageExcel() {
-          this.header = new Header();
-          this.message = new ArrayList<Body>();
-      }
+      public class MessageExcel {
+         @Sheet(name = "test")
+         private Header header;
+         @Sheet(name = "test1")
+         private List<Body> message;
+
+        public MessageExcel() {
+           this.header = new Header();
+           this.message = new ArrayList<Body>();
+       }
 //
       public Header getHeader() {
           return header;
